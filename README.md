@@ -6,4 +6,4 @@ li - *list item*
 
 ul = ⏺
 ol = 🔢
-li = 1️⃣ (item individual)
+li = 1️⃣ (item individual)# Listas-HTML
